@@ -85,7 +85,7 @@ SLEEP_CONSEC = 50     # SLEEPING 판정 연속 프레임 수
 
 ---
 
-## 📈 포트폴리오 확장 아이디어
+## 📈 확장 아이디어
 
 - [ ] 경고음 추가 (`playsound` 또는 `pygame`)
 - [ ] 감지 로그 CSV 저장 → EDA / 시각화
